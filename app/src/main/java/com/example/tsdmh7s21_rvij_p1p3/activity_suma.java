@@ -1,0 +1,54 @@
+package com.example.tsdmh7s21_rvij_p1p3;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.TextView;
+
+import androidx.activity.EdgeToEdge;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
+
+public class activity_suma extends AppCompatActivity {
+    EditText n1 , n2;
+
+    Button btnp2;
+
+    TextView lbresultado;
+
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
+        setContentView(R.layout.activity_suma);
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
+            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            return insets;
+
+        });
+        n1 = findViewById(R.id.n1);
+        btnp2 = findViewById(R.id.btnp2);
+        n2 = findViewById(R.id.n2);
+        lbresultado = findViewById(R.id.lbresultado);
+
+
+    }
+
+    public void onClicksuma(View view){
+        int v1,v2;
+        v1 = Integer.parseInt(n1.getText().toString());
+        v2 = Integer.parseInt(n2.getText().toString());
+        String cadena = "El resultado de la suma es :"+String.valueOf( v1+v2);
+        lbresultado.setText(cadena);
+
+
+
+    }
+
+
+}

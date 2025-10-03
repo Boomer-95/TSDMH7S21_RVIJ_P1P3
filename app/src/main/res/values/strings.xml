@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">TSDMH7S21_RVIJ_P1P3</string>
+    <string name="txt1">Calculadora de Operaciones básicas</string>
+    <string name="txtsuma">Operación Suma</string>
+    <string name="txtresta">Operación Restar</string>
+    <string name="txtmulti">Operación Multiplicar</string>
+    <string name="txtdivi">Operación Dividir</string>
+    <string name="txtN">Operacion Potencia</string>
+    <string name="txtraiz">Operación Raiz</string>
+    <string name="btnsu">Sumar</string>
+    <string name="btnre">Restar</string>
+    <string name="btnmul">Multiplicar</string>
+    <string name="btndi">Dividir</string>
+    <string name="btnN">^n</string>
+    <string name="btnra">Raíz</string>
+
+    <string name="txts1">Ingresa el primer numero </string>
+    <string name="txts2">Ingresa el segundo numero</string>
+    <string name="lbn1">Primer Numero</string>
+    <string name="lbn2">Segundo Numero</string>
+    <string name="btnp2">Sumar</string>
+
+    <string name="lbN">Ingresa la base</string>
+    <string name="lbNN">Ingresa el exponente </string>
+<string name="pp">Potencia</string>
+
+    <string name="lbrr">Ingresa el radicando</string>
+    <string name="lbri">Ingresa el indice</string>
+
+</resources>
